@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="loadBooks()">
+  <div class="container dashboard-container">
+    <div class="card dashboard-card">
+      <div class="top-bar">
+        <h2>Book Management System</h2>
+        <button class="logout-btn" onclick="logoutUser()">Logout</button>
+      </div>
+
+      <div class="book-form">
+        <input type="text" id="title" placeholder="Book title" />
+        <input type="text" id="author" placeholder="Author name" />
+        <input type="number" id="year" placeholder="Published year" />
+        <button onclick="addBook()">Add Book</button>
+      </div>
+
+      <p id="bookMessage" class="message"></p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Author</th>
+              <th>Year</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="bookTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
